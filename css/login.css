@@ -1,0 +1,130 @@
+
+/* =================================
+MEDICITAS - ESTILOS DEL LOGIN
+================================= */
+
+.login-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #eaf4ff, #f5f8fc, #e8f2f8);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Contenedor principal */
+
+.login-page .container {
+    padding: 25px 15px;
+}
+
+/* Tarjeta de inicio de sesión */
+
+.login-page .login-card {
+    width: 100%;
+    max-width: 430px;
+    padding: 40px 35px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 15px 45px rgba(30, 64, 100, 0.12);
+    border: 1px solid rgba(220, 232, 245, 0.8);
+}
+
+/* Nombre de MediCitas */
+
+.login-page .login-logo {
+    color: #1769aa;
+    font-size: 2.2rem;
+    font-weight: 750;
+    letter-spacing: -1px;
+    margin-bottom: 8px;
+}
+
+.login-page .login-card p {
+    color: #718096;
+    font-size: 0.95rem;
+}
+
+/* Etiquetas */
+
+.login-page .form-label {
+    color: #34445a;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* Campos de entrada */
+
+.login-page .form-control {
+    min-height: 48px;
+    padding: 12px 15px;
+    border: 1px solid #dce5ef;
+    border-radius: 10px;
+    background-color: #f9fbfd;
+    color: #263445;
+    transition: all 0.2s ease;
+}
+
+.login-page .form-control:focus {
+    background-color: #ffffff;
+    border-color: #3285c7;
+    box-shadow: 0 0 0 3px rgba(50, 133, 199, 0.13);
+}
+
+/* Opciones y enlaces */
+
+.login-page .form-check-label {
+    color: #64748b;
+    font-size: 0.88rem;
+}
+
+.login-page .form-check-input:checked {
+    background-color: #1769aa;
+    border-color: #1769aa;
+}
+
+.login-page a {
+    color: #1769aa;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 500;
+}
+
+.login-page a:hover {
+    color: #0d4779;
+    text-decoration: underline;
+}
+
+/* Botón de ingreso */
+
+.login-page .login-card .btn-primary {
+    min-height: 49px;
+    background: linear-gradient(135deg, #1976bd, #125a96);
+    border: none;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.login-page .login-card .btn-primary:hover {
+    background: linear-gradient(135deg, #125f9d, #0d4779);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 16px rgba(18, 90, 150, 0.2);
+}
+
+/* Mensajes del formulario */
+
+.login-page #mensaje {
+    font-size: 0.9rem;
+}
+
+/* Adaptación a celulares */
+
+@media (max-width: 480px) {
+    .login-page .login-card {
+        padding: 30px 22px;
+        border-radius: 16px;
+    }
+
+    .login-page .login-logo {
+        font-size: 1.9rem;
+    }
+}
