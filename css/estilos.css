@@ -1,0 +1,550 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #263445;
+    margin: 0;
+}
+
+header {
+    background-color: #1769aa;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+main h2 {
+    color: #1769aa;
+    font-weight: bold;
+}
+
+main p {
+    color: #5c6878;
+    font-size: 17px;
+}
+
+
+
+
+
+/* Pantalla de inicio de sesión */
+
+.login-page {
+    background: linear-gradient(135deg, #eaf4fc, #f7faff);
+}
+
+.login-card {
+    background-color: white;
+    width: 100%;
+    max-width: 430px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.login-logo {
+    color: #1769aa;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.login-card .form-control {
+    padding: 11px;
+    border-radius: 8px;
+}
+
+.login-card .btn {
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #1769aa;
+}
+
+.login-card a {
+    color: #1769aa;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.login-card a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* MÓDULO DE PACIENTES */
+
+.patient-form-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e8edf3;
+}
+
+.patient-form-card .form-control,
+.patient-form-card .form-select {
+    padding: 10px;
+    border-color: #dce3eb;
+}
+
+.patient-form-card label {
+    color: #465569;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.patient-form-card .btn-primary {
+    background-color: #1769aa;
+    border-color: #1769aa;
+}
+
+.patient-form-card table {
+    margin-bottom: 0;
+}
+
+.patient-form-card thead th {
+    color: #66758a;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.patient-form-card tbody td {
+    color: #465569;
+    font-size: 14px;
+}
+
+
+
+
+
+/*PANEL PRINCIPAL - MEDICITAS*/
+
+.dashboard-page {
+    min-height: 100vh;
+    background-color: #f4f7fb;
+}
+
+.dashboard-page > .d-flex {
+    min-height: 100vh;
+}
+
+/* MENÚ LATERAL */
+
+.dashboard-page .sidebar {
+    width: 250px;
+    min-width: 250px;
+    min-height: 100vh;
+    background-color: #ffffff;
+    border-right: 1px solid #e8edf3;
+    display: flex;
+    flex-direction: column;
+    padding: 28px 18px 20px;
+}
+
+.sidebar-brand {
+    padding: 0 12px 30px;
+}
+
+.sidebar-brand h3 {
+    color: #1769aa;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.sidebar-brand small {
+    color: #8491a3;
+    font-size: 13px;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sidebar-menu a,
+.sidebar-bottom a {
+    display: block;
+    padding: 12px 14px;
+    color: #536276;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.sidebar-menu a:hover,
+.sidebar-bottom a:hover {
+    background-color: #edf5fc;
+    color: #1769aa;
+}
+
+.sidebar-menu a.active {
+    background-color: #e8f2fc;
+    color: #1769aa;
+    font-weight: 600;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    padding-top: 25px;
+    border-top: 1px solid #edf0f4;
+}
+
+.sidebar-bottom a {
+    color: #c04c4c;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+.dashboard-page .dashboard-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+    overflow-x: hidden;
+}
+
+/* ENCABEZADO */
+
+.dashboard-page .dashboard-header {
+    background-color: #ffffff;
+    color: #263445;
+    padding: 22px 28px;
+    border-radius: 12px;
+    border: 1px solid #e8edf3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+}
+
+.dashboard-header h4 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #263445;
+}
+
+.dashboard-header p {
+    color: #8491a3;
+    font-size: 14px;
+    margin: 0;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #536276;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    background-color: #1769aa;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* TÍTULOS DE SECCIÓN */
+
+.dashboard-page .section-title {
+    color: #263445;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+/* TARJETAS DE RESUMEN */
+
+.summary-card {
+    height: 100%;
+    min-height: 145px;
+    padding: 22px;
+    background-color: #ffffff;
+    border: 1px solid #e8edf3;
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.summary-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(35, 65, 95, 0.07);
+}
+
+.summary-card span {
+    display: block;
+    color: #68778a;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.summary-card h2 {
+    color: #1769aa;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.summary-card small {
+    color: #9aa5b3;
+    font-size: 12px;
+}
+
+/* TABLA DE CITAS */
+
+.dashboard-table {
+    background-color: #ffffff;
+    border: 1px solid #e8edf3;
+    border-radius: 12px;
+    padding: 8px 18px;
+    overflow-x: auto;
+}
+
+.dashboard-table table {
+    margin-bottom: 0;
+    min-width: 600px;
+}
+
+.dashboard-table thead th {
+    color: #758397;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 17px 12px;
+    border-bottom: 1px solid #edf0f4;
+    white-space: nowrap;
+}
+
+.dashboard-table tbody td {
+    color: #465569;
+    font-size: 13px;
+    padding: 17px 12px;
+    border-bottom: 1px solid #f0f2f5;
+}
+
+.dashboard-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ESTADOS DE LAS CITAS */
+
+.status {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.status.pending {
+    background-color: #fff3d9;
+    color: #a87512;
+}
+
+.status.confirmed {
+    background-color: #e2f5e9;
+    color: #25834b;
+}
+
+/* ENLACE VER TODAS */
+
+.view-link {
+    color: #1769aa;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.view-link:hover {
+    text-decoration: underline;
+}
+
+/* ACCESOS RÁPIDOS */
+
+.quick-card {
+    display: block;
+    height: 100%;
+    padding: 22px;
+    background-color: #ffffff;
+    border: 1px solid #e8edf3;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.quick-card:hover {
+    border-color: #b7d5f0;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(35, 65, 95, 0.06);
+}
+
+.quick-card h6 {
+    color: #1769aa;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.quick-card p {
+    color: #8491a3;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* PIE DE PÁGINA */
+
+.dashboard-footer {
+    margin-top: 40px;
+    padding: 20px 0 5px;
+    border-top: 1px solid #e5eaf0;
+    color: #98a3b1;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* DISEÑO PARA TABLET Y CELULAR */
+/* ==================================
+   MEDICITAS - DISEÑO RESPONSIVE
+================================== */
+
+.dashboard-layout {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Elementos exclusivos para celular */
+.mobile-header,
+.mobile-offcanvas {
+    display: none;
+}
+
+/* Botón hamburguesa */
+.mobile-menu-button {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #e1e8f0;
+    border-radius: 10px;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.mobile-menu-button span {
+    width: 19px;
+    height: 2px;
+    background: #1769aa;
+    border-radius: 3px;
+}
+
+/* Panel de navegación móvil */
+.mobile-offcanvas {
+    --bs-offcanvas-width: 290px;
+}
+
+.mobile-offcanvas .offcanvas-header {
+    padding: 25px 22px;
+    border-bottom: 1px solid #e8edf3;
+}
+
+.mobile-offcanvas .offcanvas-title {
+    color: #1769aa;
+    font-weight: 700;
+}
+
+.mobile-offcanvas .sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.mobile-offcanvas .sidebar-menu a {
+    padding: 13px;
+}
+
+/* TABLET Y CELULAR */
+@media (max-width: 768px) {
+
+    .dashboard-layout {
+        display: block;
+    }
+
+    .dashboard-page .sidebar {
+        display: none !important;
+    }
+
+    .mobile-header {
+        display: flex;
+        align-items: center;
+        gap: 13px;
+        margin-bottom: 18px;
+    }
+
+    .mobile-header strong {
+        color: #1769aa;
+        font-size: 19px;
+    }
+
+    .mobile-offcanvas {
+        display: block;
+    }
+
+    .dashboard-page .dashboard-content {
+        width: 100%;
+        min-width: 0;
+        padding: 18px;
+    }
+
+    .dashboard-page .dashboard-header {
+        display: block;
+        padding: 18px;
+    }
+
+    .dashboard-page .dashboard-header h4 {
+        font-size: 19px;
+    }
+
+    .dashboard-page .user-info {
+        margin-top: 15px;
+        justify-content: flex-end;
+    }
+}
+
+/* CELULARES PEQUEÑOS */
+@media (max-width: 480px) {
+
+    .dashboard-page .dashboard-content {
+        padding: 13px;
+    }
+
+    .mobile-header {
+        margin-bottom: 15px;
+    }
+
+    .dashboard-page .summary-card {
+        min-height: 125px;
+    }
+}
+

@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacientes | MediCitas</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- MENÚ LATERAL PARA COMPUTADOR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <h3>MediCitas</h3>
+            <small>Gestión médica</small>
+        </div>
+
+        <nav class="sidebar-menu">
+            <a href="dashboard.html">Inicio</a>
+            <a href="pacientes.html" class="active">Pacientes</a>
+            <a href="medicos.html">Médicos</a>
+            <a href="citas.html">Programar citas</a>
+            <a href="consultas.html">Consultar citas</a>
+            <a href="administracion.html">Administración</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="login.html">Cerrar sesión</a>
+        </div>
+
+    </aside>
+
+    <!-- MENÚ DESPLEGABLE PARA CELULAR -->
+    <div class="offcanvas offcanvas-end mobile-offcanvas"
+         tabindex="-1"
+         id="menuMovil"
+         aria-labelledby="menuMovilLabel">
+
+        <div class="offcanvas-header">
+            <div>
+                <h5 class="offcanvas-title" id="menuMovilLabel">MediCitas</h5>
+                <small>Gestión médica</small>
+            </div>
+
+            <button type="button" class="btn-close"
+                    data-bs-dismiss="offcanvas"
+                    aria-label="Cerrar"></button>
+        </div>
+
+        <div class="offcanvas-body">
+            <nav class="sidebar-menu">
+                <a href="dashboard.html">Inicio</a>
+                <a href="pacientes.html" class="active">Pacientes</a>
+                <a href="medicos.html">Médicos</a>
+                <a href="citas.html">Programar citas</a>
+                <a href="consultas.html">Consultar citas</a>
+                <a href="administracion.html">Administración</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="login.html">Cerrar sesión</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="dashboard-content">
+
+        <header class="dashboard-header">
+
+            <div class="mobile-header">
+                <button class="mobile-menu-button"
+                        type="button"
+                        data-bs-toggle="offcanvas"
+                        data-bs-target="#menuMovil"
+                        aria-controls="menuMovil"
+                        aria-label="Abrir navegación">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <strong>MediCitas</strong>
+            </div>
+
+            <div>
+                <h4>Gestión de pacientes</h4>
+                <p>Registro y consulta de pacientes del sistema.</p>
+            </div>
+
+            <div class="user-info">
+                <span>Administrador</span>
+                <div class="user-avatar">A</div>
+            </div>
+
+        </header>
+
+        <!-- FORMULARIO -->
+        <section class="patient-section mt-4">
+
+            <h5 class="section-title mb-3">Registrar paciente</h5>
+
+            <div class="patient-form-card">
+
+                <form id="patientForm">
+
+                    <div class="row g-3">
+
+                        <div class="col-md-6">
+                            <label for="nombrePaciente" class="form-label">Nombre completo</label>
+                            <input type="text" id="nombrePaciente"
+                                   class="form-control"
+                                   placeholder="Nombre del paciente" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="documentoPaciente" class="form-label">Número de documento</label>
+                            <input type="text" id="documentoPaciente"
+                                   class="form-control"
+                                   placeholder="Número de identificación"
+                                   pattern="[0-9]{6,15}" maxlength="15" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="correoPaciente" class="form-label">Correo electrónico</label>
+                            <input type="email" id="correoPaciente"
+                                   class="form-control"
+                                   placeholder="paciente@correo.com" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="telefonoPaciente" class="form-label">Teléfono</label>
+                            <input type="tel" id="telefonoPaciente"
+                                   class="form-control"
+                                   placeholder="Número de contacto"
+                                   pattern="[0-9]{7,10}" maxlength="10" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="fechaPaciente" class="form-label">Fecha de nacimiento</label>
+                            <input type="date" id="fechaPaciente"
+                                   class="form-control" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="generoPaciente" class="form-label">Género</label>
+                            <select id="generoPaciente" class="form-select" required>
+                                <option value="">Seleccionar</option>
+                                <option>Femenino</option>
+                                <option>Masculino</option>
+                                <option>Otro</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="mt-4">
+                        <button type="submit" class="btn btn-primary">
+                            Registrar paciente
+                        </button>
+
+                        <button type="reset" class="btn btn-outline-secondary">
+                            Limpiar formulario
+                        </button>
+                    </div>
+
+                    <div id="patientMessage" class="mt-3"></div>
+
+                </form>
+
+            </div>
+        </section>
+
+        <!-- LISTADO DE PACIENTES -->
+        <section class="mt-5">
+
+            <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+                <h5 class="section-title mb-0">Pacientes registrados</h5>
+                <span class="badge text-bg-primary" id="patientCount">3 pacientes</span>
+            </div>
+
+            <div class="patient-form-card">
+
+                <div class="mb-3">
+                    <input type="search" id="buscarPaciente"
+                           class="form-control"
+                           placeholder="Buscar por nombre o documento...">
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table align-middle">
+                        <thead>
+                            <tr>
+                                <th>Nombre</th>
+                                <th>Documento</th>
+                                <th>Correo electrónico</th>
+                                <th>Teléfono</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="patientTable">
+
+                            <tr>
+                                <td>Laura Martínez</td>
+                                <td>1082456789</td>
+                                <td>laura@email.com</td>
+                                <td>3104567890</td>
+                            </tr>
+
+                            <tr>
+                                <td>Carlos Ramírez</td>
+                                <td>1078564321</td>
+                                <td>carlos@email.com</td>
+                                <td>3156789012</td>
+                            </tr>
+
+                            <tr>
+                                <td>María Rodríguez</td>
+                                <td>1002345678</td>
+                                <td>maria@email.com</td>
+                                <td>3201234567</td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+
+                <p id="emptyPatients" class="text-secondary text-center d-none">
+                    No se encontraron pacientes.
+                </p>
+
+            </div>
+        </section>
+
+        <footer class="dashboard-footer">
+            MediCitas © 2026 - Sistema de Gestión de Citas Médicas
+        </footer>
+
+    </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/app.js"></script>
+
+</body>
+</html>
